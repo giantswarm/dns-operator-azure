@@ -15,7 +15,7 @@ require (
 	github.com/giantswarm/micrologger v1.1.2
 	github.com/go-logr/logr v1.4.4
 	github.com/google/uuid v1.6.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	github.com/prometheus/client_golang v1.25.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
