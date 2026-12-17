@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.7.0] - 2026-12-16
+
 ### Removed
 
 - Remove the Kyverno PolicyException and the `kyvernoPolicyExceptions` values. It excepted `disallow-host-ports` and `disallow-host-namespaces`, but the operator hasn't used the host network since 2.1.0, so it no longer fails them.
@@ -237,7 +239,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release
 
-[Unreleased]: https://github.com/giantswarm/dns-operator-azure/compare/v2.6.2...HEAD
+[Unreleased]: https://github.com/giantswarm/dns-operator-azure/compare/v2.7.0...HEAD
+[2.7.0]: https://github.com/giantswarm/dns-operator-azure/compare/v2.6.2...v2.7.0
 [2.6.2]: https://github.com/giantswarm/dns-operator-azure/compare/v2.6.1...v2.6.2
 [2.6.1]: https://github.com/giantswarm/dns-operator-azure/compare/v2.6.0...v2.6.1
 [2.6.0]: https://github.com/giantswarm/dns-operator-azure/compare/v2.5.0...v2.6.0
